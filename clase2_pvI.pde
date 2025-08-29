@@ -1,9 +1,16 @@
-void setup(){
+color fondo;
+
+void setup() {
   size(640, 360);
-  background(20);
-  fill(255,45,23);
+  fondo = color(20);
 }
 
-void draw(){
-  ellipse(200,200,200,200);
+void draw() {
+  background(fondo);
+  fill(255, 45, 23); 
+  ellipse(200, 200, 200, 200); 
+}
+
+void keyPressed() {
+  fondo = color(random(255), random(255), random(255));
 }
